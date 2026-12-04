@@ -1,0 +1,9 @@
+=== CSV SUMMARY STATISTICS ===
+Input File: data.csv
+Total Students: 4
+Average Age: 21.5
+Minimum Age: 20
+Maximum Age: 23
+Average Score: 87.5
+Minimum Score: 80
+Maximum Score: 95

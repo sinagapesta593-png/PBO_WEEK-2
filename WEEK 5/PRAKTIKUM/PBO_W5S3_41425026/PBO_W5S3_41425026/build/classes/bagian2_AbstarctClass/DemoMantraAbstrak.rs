@@ -1,0 +1,5 @@
+bagian2_AbstarctClass.ExpectoPatronum
+bagian2_AbstarctClass.Expelliarmus
+bagian2_AbstarctClass.DemoMantraAbstrak
+bagian2_AbstarctClass.MantraAbstrak
+bagian2_AbstarctClass.Lumos
